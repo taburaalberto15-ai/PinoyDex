@@ -1,4 +1,3 @@
-
 <?php
 // ==========================================
 // PINOYDEX ADMIN LOGIN
@@ -6,6 +5,20 @@
 // ==========================================
 
 if (session_status() === PHP_SESSION_NONE) {
+    $isHttps = (
+        (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https')
+    );
+
+    session_set_cookie_params([
+        'lifetime' => 0,
+        'path' => '/',
+        'domain' => '',
+        'secure' => $isHttps,
+        'httponly' => true,
+        'samesite' => 'Lax'
+    ]);
+
     session_start();
 }
 
@@ -16,6 +29,7 @@ $basePath = rtrim(
 );
 
 // Database connection.
+
 require_once __DIR__ . '/../config/database.php';
 
 $error = '';
