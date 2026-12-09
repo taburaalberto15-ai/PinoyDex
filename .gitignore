@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+config/database.php
+uploads/
+reset_admin.php
+admin/test.php
+
+*.log
+.DS_Store
+Thumbs.db
