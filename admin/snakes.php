@@ -771,7 +771,7 @@ $editMode = is_array($editSnake);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Manage Snakes | PinoyDex Admin</title>
-    <link rel="stylesheet" href="/PinoyDex/assets/theme.css?v=1">
+    <link rel="stylesheet" href="/assets/theme.css?v=1">
     <!-- POPPINS FONT -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

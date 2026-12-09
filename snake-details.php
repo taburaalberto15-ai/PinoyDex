@@ -33,7 +33,7 @@ function getSnakeImageUrl($path): string {
         return '';
     }
 
-    return '/PinoyDex/' . $path;
+    return '/' . $path;
 }
 
 /* GET SNAKE ID */

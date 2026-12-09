@@ -189,7 +189,7 @@ try {
                     rgba(7,35,23,0.96),
                     rgba(10,48,31,0.76)
                 ),
-                url("/PinoyDex/images/philippine-forest.jpg")
+                url("/images/philippine-forest.jpg")
                 center/cover no-repeat,
                 var(--green-dark);
             color: white;
@@ -676,18 +676,18 @@ try {
 
 <nav class="floating-nav">
 
-    <a href="/PinoyDex/index.php" class="nav-logo">
+    <a href="/index.php" class="nav-logo">
         🐍 PinoyDex
     </a>
 
     <div class="nav-links">
-        <a href="/PinoyDex/index.php#explore">Explore Snakes</a>
-        <a href="/PinoyDex/index.php#features">Features</a>
-        <a href="/PinoyDex/conservation.php" class="active">Conservation</a>
-        <a href="/PinoyDex/index.php#about">About</a>
+        <a href="/index.php#explore">Explore Snakes</a>
+        <a href="/index.php#features">Features</a>
+        <a href="/conservation.php" class="active">Conservation</a>
+        <a href="/index.php#about">About</a>
     </div>
 
-    <a href="/PinoyDex/admin/login.php" class="nav-admin">
+    <a href="/admin/login.php" class="nav-admin">
         Admin Login
     </a>
 
@@ -849,7 +849,7 @@ try {
                             </span>
 
                             <a
-                                href="/PinoyDex/snakes.php?search=<?= urlencode($status['status_name']) ?>"
+                                href="/snakes.php?search=<?= urlencode($status['status_name']) ?>"
                                 class="status-link"
                             >
                                 Explore Snake Directory →
@@ -1078,15 +1078,15 @@ try {
 
     <div class="footer-links">
 
-        <a href="/PinoyDex/index.php">Home</a>
+        <a href="/index.php">Home</a>
 
-        <a href="/PinoyDex/snakes.php">Snake Directory</a>
+        <a href="/snakes.php">Snake Directory</a>
 
-        <a href="/PinoyDex/conservation.php">Conservation</a>
+        <a href="/conservation.php">Conservation</a>
 
-        <a href="/PinoyDex/index.php#about">About</a>
+        <a href="/index.php#about">About</a>
 
-        <a href="/PinoyDex/admin/login.php">Admin Login</a>
+        <a href="/admin/login.php">Admin Login</a>
 
     </div>
 

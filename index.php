@@ -257,7 +257,7 @@ try {
                 rgba(5,30,19,.95),
                 rgba(11,57,37,.72)
             ),
-            url('/PinoyDex/images/philippine-forest.jpg')
+            url('/images/philippine-forest.jpg')
             center/cover no-repeat;
 
         background-color: var(--green-dark);
@@ -832,35 +832,35 @@ try {
 
 <header class="navbar">
 
-    <a href="/PinoyDex/index.php" class="logo">
+    <a href="/index.php" class="logo">
         🐍 Pinoy<span>Dex</span>
     </a>
 
     <nav class="nav-links">
 
-        <a href="/PinoyDex/index.php#explore">
+        <a href="/index.php#explore">
             Explore Snakes
         </a>
 
-        <a href="/PinoyDex/index.php#features">
+        <a href="/index.php#features">
             Features
         </a>
 
-        <a href="/PinoyDex/snakes.php">
+        <a href="/snakes.php">
             Directory
         </a>
 
-        <a href="/PinoyDex/conservation.php">
+        <a href="/conservation.php">
             Conservation
         </a>
 
-        <a href="/PinoyDex/index.php#about">
+        <a href="/index.php#about">
             About
         </a>
 
     </nav>
 
-    <a href="/PinoyDex/admin/login.php" class="nav-admin">
+    <a href="/admin/login.php" class="nav-admin">
         Admin Login
     </a>
 
@@ -973,7 +973,7 @@ try {
     <div class="explore-tools">
 
         <form
-            action="/PinoyDex/index.php"
+            action="/index.php"
             method="GET"
             class="search-form"
         >
@@ -1003,21 +1003,21 @@ try {
         <div class="filter-menu">
 
             <a
-                href="/PinoyDex/index.php?filter=all#explore"
+                href="/index.php?filter=all#explore"
                 class="filter-link <?= $filter === 'all' ? 'active' : '' ?>"
             >
                 All Snakes
             </a>
 
             <a
-                href="/PinoyDex/index.php?filter=venomous#explore"
+                href="/index.php?filter=venomous#explore"
                 class="filter-link <?= $filter === 'venomous' ? 'active' : '' ?>"
             >
                 Venomous
             </a>
 
             <a
-                href="/PinoyDex/index.php?filter=non-venomous#explore"
+                href="/index.php?filter=non-venomous#explore"
                 class="filter-link <?= $filter === 'non-venomous' ? 'active' : '' ?>"
             >
                 Non-Venomous
@@ -1055,7 +1055,7 @@ try {
                         $imagePath !== '' &&
                         strpos($imagePath, 'uploads/snakes/') === 0
                     ) {
-                        $imageUrl = '/PinoyDex/' . $imagePath;
+                        $imageUrl = '/' . $imagePath;
                     }
 
                     $description = trim(
@@ -1210,7 +1210,7 @@ try {
                     <br>
 
                     <a
-                        href="/PinoyDex/index.php"
+                        href="/index.php"
                         class="btn btn-light"
                     >
                         View All Snakes
@@ -1367,27 +1367,27 @@ try {
 
             <h4>Quick Links</h4>
 
-            <a href="/PinoyDex/index.php">
+            <a href="/index.php">
                 Home
             </a>
 
-            <a href="/PinoyDex/snakes.php">
+            <a href="/snakes.php">
                 Snake Directory
             </a>
 
-            <a href="/PinoyDex/conservation.php">
+            <a href="/conservation.php">
                 Conservation
             </a>
 
-            <a href="/PinoyDex/index.php#features">
+            <a href="/index.php#features">
                 Features
             </a>
 
-            <a href="/PinoyDex/index.php#about">
+            <a href="/index.php#about">
                 About
             </a>
 
-            <a href="/PinoyDex/admin/login.php">
+            <a href="/admin/login.php">
                 Admin Login
             </a>
 

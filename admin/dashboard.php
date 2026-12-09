@@ -159,7 +159,7 @@
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
             <title>Admin Dashboard | PinoyDex</title>
-            <link rel="stylesheet" href="/PinoyDex/assets/theme.css?v=1">
+            <link rel="stylesheet" href="/assets/theme.css?v=1">
             <meta
                 name="description"
                 content="PinoyDex administrator dashboard for managing Philippine snake information."

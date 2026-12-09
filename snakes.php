@@ -45,7 +45,7 @@ function snakeImageUrl($path): string {
         return '';
     }
 
-    return '/PinoyDex/' . $path;
+    return '/' . $path;
 }
 
 /* ==========================================
