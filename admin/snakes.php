@@ -2652,6 +2652,7 @@ snakeForm.addEventListener('submit', function () {
 })();
 
 </script>
-
+<script src="live-snakes.js"></script>
+</body>
 </body>
 </html>
