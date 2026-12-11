@@ -97,6 +97,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             } else {
 
+            error_log('PINOYDEX CHECK: ' . (empty($admin) ? 'ADMIN NOT FOUND' : 'PASSWORD MISMATCH')
+    . ' | DB=' . $conn->query('SELECT DATABASE()')->fetchColumn());
                 $error = 'Invalid username or password.';
             }
 
